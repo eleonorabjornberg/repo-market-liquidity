@@ -56,6 +56,16 @@
       "last_checked_utc": "2026-12-15T01:40:36Z"
     },
     {
+      "quarter": "2026-06-30",
+      "url": "https://cdr.ffiec.gov/public/PWS/DownloadBulkData.aspx",
+      "file": "2026-06-30-074404fccb7cd9c677ecd210b81b309f4baf01336152d53756e1bdc1dfb63621.zip",
+      "download_name": "FFIEC CDR Call Bulk All Schedules 06302026.zip",
+      "sha256": "074404fccb7cd9c677ecd210b81b309f4baf01336152d53756e1bdc1dfb63621",
+      "size": 5981876,
+      "first_retrieved_utc": "2026-12-16T02:19:05Z",
+      "last_checked_utc": "2026-12-16T02:19:05Z"
+    },
+    {
       "quarter": "2026-09-30",
       "url": "https://cdr.ffiec.gov/public/PWS/DownloadBulkData.aspx",
       "file": "2026-09-30-ffe883452f64557941c6cfa6eb4db697f9cb946fb458f714ab01f9de2924a3a2.zip",
@@ -64,6 +74,16 @@
       "size": 5481556,
       "first_retrieved_utc": "2026-11-16T15:45:07Z",
       "last_checked_utc": "2026-12-15T01:40:36Z"
+    },
+    {
+      "quarter": "2026-09-30",
+      "url": "https://cdr.ffiec.gov/public/PWS/DownloadBulkData.aspx",
+      "file": "2026-09-30-c47427bfdc14743f319e6b902f67f37f2c8183bec49d514effec54097d588083.zip",
+      "download_name": "FFIEC CDR Call Bulk All Schedules 09302026.zip",
+      "sha256": "c47427bfdc14743f319e6b902f67f37f2c8183bec49d514effec54097d588083",
+      "size": 5482983,
+      "first_retrieved_utc": "2026-12-16T02:19:05Z",
+      "last_checked_utc": "2026-12-16T02:19:05Z"
     }
   ]
 }
