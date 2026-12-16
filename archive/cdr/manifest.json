@@ -63,7 +63,7 @@
       "sha256": "074404fccb7cd9c677ecd210b81b309f4baf01336152d53756e1bdc1dfb63621",
       "size": 5981876,
       "first_retrieved_utc": "2026-12-16T02:19:05Z",
-      "last_checked_utc": "2026-12-16T02:19:05Z"
+      "last_checked_utc": "2026-12-16T17:13:22Z"
     },
     {
       "quarter": "2026-09-30",
@@ -83,7 +83,7 @@
       "sha256": "c47427bfdc14743f319e6b902f67f37f2c8183bec49d514effec54097d588083",
       "size": 5482983,
       "first_retrieved_utc": "2026-12-16T02:19:05Z",
-      "last_checked_utc": "2026-12-16T02:19:05Z"
+      "last_checked_utc": "2026-12-16T17:13:22Z"
     }
   ]
 }
